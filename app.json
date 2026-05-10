@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Habit Calendar",
+    "slug": "habit-calendar",
+    "version": "0.1.0",
+    "icon": "./assets/habits_icon.png",
+    "orientation": "portrait",
+    "jsEngine": "hermes",
+    "scheme": "habitcalendar",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.habitcalendar",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/habits_icon.png",
+        "backgroundColor": "#F4F1E8"
+      },
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#2E7D5B",
+          "defaultChannel": "habit-reminders"
+        }
+      ],
+      "expo-font",
+      "expo-sqlite",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "googleOAuth": {
+        "androidClientId": "",
+        "webClientId": ""
+      }
+    }
+  }
+}

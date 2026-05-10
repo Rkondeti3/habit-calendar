@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# expo / react native
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# local run artifacts
+.run/
+*.log
+expo-*.log
+
+# native build output
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+
+# editor / OS
+.DS_Store
+Thumbs.db
+
